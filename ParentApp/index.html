@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Parent App</title>
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <style>
+    #widget-container {
+      width: 400px;
+      margin: 20px;
+      border: 1px solid #ccc;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Parent Application</h1>
+  <div id="widget-container"></div>
+
+  <!-- Load widget bundle -->
+  <script src="../build/static/js/main.59918f7e.js"></script>
+  <script>
+    const widgetData = {
+      env: "development",
+      users: {
+        username: "Rohith Sri",
+        initials: "RS",
+        userId: "fd83dc7c853b4ccd85c5059cf94028fe",
+        isFirstTimeAITutorUser: true
+      },
+      context: {
+        bookTitle: "Pearson Edexcel GCSE",
+        productModel: "EXTERNAL_ACTIVEHUB",
+        indexId: "HE_CS_161207",
+        pageId: "page-2",
+        doublePageId: [],
+        bookID: "HE_CS_161207_Manoj",
+        flashCardTenantObj: { tenantId: "28382eac-8d80-48d5-a69c-e06603073e67", tenantKey: "..." },
+        berlinTenantObject: { tenantId: "28382eac-8d80-48d5-a69c-e06603073e67", tenantKey: "..." }
+      },
+      token: {
+        status: 'success',
+        data: {
+          access_token: "TOKEN_HERE"
+          
+        }
+      }
+    };
+
+    // Mount the widget
+    MyWidget.mount('#widget-container', widgetData);
+
+    // Optional: unmount after some time
+    // setTimeout(() => MyWidget.unmount('#widget-container'), 10000);
+  </script>
+</body>
+</html>
